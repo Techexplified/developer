@@ -1,9 +1,10 @@
 import "./App.css";
+import Developer from "./developer";
 
 function App() {
   return (
     <>
-      <h1>Coming Soon</h1>
+      <Developer/>
     </>
   );
 }
